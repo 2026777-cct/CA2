@@ -4,6 +4,8 @@
  */
 package ca2;
 
+import java.util.Scanner;
+
 /**
  *
  * @author Penna
@@ -14,7 +16,17 @@ public class CA2 {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-        // TODO code application logic here
+        
+        Scanner myKB = new Scanner (System.in);
+        
+        System.out.println("Pennapa Tisayangkul - 2026777");
+        
+        
+        
+        
+        
+        
+        
     }
     
 }
